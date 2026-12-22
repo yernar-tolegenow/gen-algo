@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+_course_check/
+data/
+MODEL_CACHE/
+*.zip
+.DS_Store

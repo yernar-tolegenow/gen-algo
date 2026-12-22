@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "limits": {
+    "max_words": 80,
+    "max_new_tokens": 256,
+    "timeout_seconds": 30
+  },
+  "improvement": {
+    "system_id": "CHOOSE_ONE",
+    "description": ""
+  },
+  "systems": {},
+  "evaluation_procedure": {}
+}

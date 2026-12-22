@@ -1,0 +1,172 @@
+{
+  "assessment_version": "2026-12-03-r4",
+  "checks": [
+    {
+      "id": "layout",
+      "status": "FAIL",
+      "message": "AssertionError: Missing files at ZIP root: artifacts/model.pt, artifacts/vocab.json, results/training.csv, results/requests.jsonl, results/metrics.csv, results/development.jsonl, results/reproduction.jsonl, results/loading.csv, results/gru_evaluation.json, results/copy_metrics.csv, results/human_review.jsonl, results/automatic_review.jsonl, results/evaluator_trace.jsonl, results/quality_summary.csv, evaluation_checks.jsonl"
+    },
+    {
+      "id": "json",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "coverage",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "records",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "metrics",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "loading",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "cpu",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "forward",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "causality",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "generation",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "quality",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "quality_summary",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "evaluation_probe",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "stepwise",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "new_inputs",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "training",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "copy_metrics",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "evaluation_checks",
+      "status": "SKIP",
+      "message": "Fix the required ZIP layout first."
+    },
+    {
+      "id": "runtime_gru_baseline",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_tinystories_baseline",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_qwen_baseline",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_chosen_baseline",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_improved",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_student_evaluator",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    },
+    {
+      "id": "runtime_prometheus",
+      "status": "FAIL",
+      "message": "Fix required files and configuration before executing models."
+    }
+  ],
+  "hosted_generation": [],
+  "teacher_baseline_is_gold": false,
+  "execution_scope": "All four systems and the improved variant: two short inputs and one same-worker repeat per combination. Saved 420-record experiments are a separate source of evidence.",
+  "resource_limits": {
+    "revision": "2026-12-03-r4",
+    "cpu_threads": 4,
+    "preparation_seconds": 900,
+    "legacy_checks_seconds": 120,
+    "generator_load_seconds": 60,
+    "generator_batch_seconds": 180,
+    "generator_request_seconds": 30,
+    "generator_rss_mib": 8192,
+    "max_words": 80,
+    "max_new_tokens": 256,
+    "student_evaluator_load_seconds": 60,
+    "student_evaluator_request_seconds": 60,
+    "student_evaluator_batch_seconds": 720,
+    "student_evaluator_rss_mib": 8192,
+    "prometheus_load_seconds": 240,
+    "prometheus_request_seconds": 90,
+    "prometheus_batch_seconds": 1200,
+    "prometheus_rss_mib": 9216,
+    "custom_asset_bytes": 5368709120,
+    "custom_assets_total_bytes": 6442450944,
+    "total_seconds": 3500,
+    "phase_execution_time_limit": 3600
+  },
+  "execution_patch": "2026-12-04-r4.2",
+  "teacher_policy": {
+    "patch_revision": "2026-12-04-r4.2",
+    "prometheus_load_seconds": 240,
+    "preparation_seconds": 900,
+    "basis": "Hosted participant submission passed 18 saved/GRU checks but shared preparation exceeded 420 seconds; r4.2 expands only preparation and preserves per-asset progress and timeout context. Prometheus initialization remains 240 seconds from r4.1.",
+    "student_limits_changed": false
+  },
+  "elapsed_seconds": 0.0004960520018357784,
+  "environment": {
+    "python": "3.11.18",
+    "torch": null
+  },
+  "total_execution_seconds": 0.10339991800719872,
+  "full_execution_complete": false
+}

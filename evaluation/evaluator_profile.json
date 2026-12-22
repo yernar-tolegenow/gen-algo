@@ -1,0 +1,13 @@
+{
+  "kind": "CHOOSE_RULE_STATISTICAL_NEURAL_OR_LLM",
+  "name": "",
+  "version": "",
+  "training_data": [],
+  "calibration": "",
+  "procedure": "",
+  "assessable_criteria": [],
+  "cost": {
+    "currency": null,
+    "amount": 0
+  }
+}
