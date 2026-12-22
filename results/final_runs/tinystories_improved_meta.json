@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "tinystories",
+    "variant": "improved",
+    "load_seconds": 1.5062399250164162,
+    "warmup_seconds": 3.730209522997029,
+    "peak_rss_mib": 676.9140625,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "tinystories",
+    "variant": "improved",
+    "prompt_id": "ordinary_00",
+    "seed": 17,
+    "continuation": "her brother yell.\n\n\"Where is my key?!\" He yelled. \n\nA moment later, Leah's mom came outside. She asked her brother why he was yelling at Leah.  \n\"I don't know,\" said him. \"It's a surprise!\" \nThe next morning, Leah and her family had breakfast together. Then they all went up to the attic.",
+    "stop_reason": "token_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "qwen",
+    "variant": "baseline",
+    "load_seconds": 4.383261231996585,
+    "warmup_seconds": 12.288421472010668,
+    "peak_rss_mib": 4646.08203125,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "qwen",
+    "variant": "baseline",
+    "prompt_id": "ordinary_00",
+    "seed": 17,
+    "continuation": "the sound of a bird in the kitchen. What is the correct answer for the question? \n\nA) Ben was in the garden but the key was still there. B) Ben was in the garden but the key was gone. C) Ben was in the garden and the key was gone. D) Ben was in the garden and the key was still there.\nAnswer:\nThe correct answer is C) Ben was in the garden and the key was gone.\n\nExplanation:\nWhen",
+    "stop_reason": "word_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}
