@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "tinystories",
+    "variant": "baseline",
+    "load_seconds": 2.7395101779839024,
+    "warmup_seconds": 1.4925956139923073,
+    "peak_rss_mib": 681.80078125,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "tinystories",
+    "variant": "baseline",
+    "prompt_id": "ordinary_00",
+    "seed": 17,
+    "continuation": "Ben shout, \"Leah, is that the key for my necklace?\" Leah felt scared and said, \"No, Ben, it's not for us.\" \n\nHer brother had found a different way to get the key and he thought it was the best adventure ever. Leah was very happy that she had found a way to get the key, but she knew it was wrong. \n\nThat night, Leah and her brother went to bed with the red key still in their hand. They learned",
+    "stop_reason": "word_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

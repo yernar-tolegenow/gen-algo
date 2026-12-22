@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "gru",
+    "variant": "baseline",
+    "load_seconds": 0.11270459200022742,
+    "warmup_seconds": 0.2726852699997835,
+    "peak_rss_mib": 244.16015625,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "gru",
+    "variant": "baseline",
+    "prompt_id": "development_00",
+    "seed": 17,
+    "continuation": "said, \" Ok, you can put on the store to take your back! \" So Jane skipped over the sidewalk and enjoyed some warm pieces of water. The island, Emma smiled and said, \" It's time for the sand and you will take it home. Let's make more more pretty! \" Molly was amazed and couldn't wait to come with it. When they got home, Lily was so happy. She thanked her mom for help and she gave her a",
+    "stop_reason": "word_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

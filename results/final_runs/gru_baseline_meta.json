@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "gru",
+    "variant": "baseline",
+    "load_seconds": 0.10542694601463154,
+    "warmup_seconds": 0.21385705799912103,
+    "peak_rss_mib": 244.60546875,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "gru",
+    "variant": "baseline",
+    "prompt_id": "ordinary_00",
+    "seed": 17,
+    "continuation": "a loud noise. \u201c What are you going? \u201d Jane said. \u201c That \u2019 s easy! \u201d He shouted at the thin door. It was an old heart! Tommy felt so excited! He had been able to help his friend in the yard. He said, \" Thank you! \"",
+    "stop_reason": "eos",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

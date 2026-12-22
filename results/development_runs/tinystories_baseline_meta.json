@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "tinystories",
+    "variant": "baseline",
+    "load_seconds": 2.8497694520046934,
+    "warmup_seconds": 1.4749895799905062,
+    "peak_rss_mib": 623.44921875,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "tinystories",
+    "variant": "baseline",
+    "prompt_id": "development_00",
+    "seed": 17,
+    "continuation": "saw that the traveler had the correct map.\n\nThe old man thanked Mina for her help and said he was really happy to have found her library. She waved goodbye and continued her journey.",
+    "stop_reason": "eos",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

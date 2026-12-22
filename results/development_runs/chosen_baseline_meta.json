@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "chosen",
+    "variant": "baseline",
+    "load_seconds": 3.3200058980146423,
+    "warmup_seconds": 5.942100210988428,
+    "peak_rss_mib": 1074.4609375,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "chosen",
+    "variant": "baseline",
+    "prompt_id": "development_00",
+    "seed": 17,
+    "continuation": "saw that the time was 6 PM.\n\nThe traveler told her he was traveling in the direction of the castle, and he'd be back by then. She asked him to take a little while to find her. He asked her to stay in the library with him, and she agreed. She took the map and headed back to the library.\n\nShe returned to the library, and opened the library's map. The map read:\n\nThe castle is located in the forest",
+    "stop_reason": "word_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

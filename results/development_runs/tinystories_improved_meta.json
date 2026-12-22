@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "tinystories",
+    "variant": "improved",
+    "load_seconds": 2.776378784998087,
+    "warmup_seconds": 4.194698420003988,
+    "peak_rss_mib": 624.03515625,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "tinystories",
+    "variant": "improved",
+    "prompt_id": "development_00",
+    "seed": 17,
+    "continuation": "knew that her mom was right; she had been in so long on her journey.\n\nAs the sun began to set, Mina returned the map to its rightful place. The moral of the story is: always be true to yourself!",
+    "stop_reason": "eos",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

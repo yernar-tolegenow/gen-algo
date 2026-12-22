@@ -6,3 +6,6 @@ data/
 MODEL_CACHE/
 *.zip
 .DS_Store
+*.log
+nohup.out
+check_results/

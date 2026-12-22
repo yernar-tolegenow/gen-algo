@@ -1,0 +1,17 @@
+{
+  "validation": {
+    "nll": 2.990408848995109,
+    "target_tokens": 84975,
+    "checkpoint_sha256": "a3d2abc5b2d2b46e753fdd57bf2c343629d70ff74d8f02b3118bd90c54620992"
+  },
+  "test": {
+    "nll": 2.9972873881343505,
+    "target_tokens": 87427,
+    "checkpoint_sha256": "a3d2abc5b2d2b46e753fdd57bf2c343629d70ff74d8f02b3118bd90c54620992"
+  },
+  "probe": {
+    "nll": 3.418756458746693,
+    "target_tokens": 945,
+    "checkpoint_sha256": "a3d2abc5b2d2b46e753fdd57bf2c343629d70ff74d8f02b3118bd90c54620992"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "loading": {
+    "system_id": "qwen",
+    "variant": "baseline",
+    "load_seconds": 5.6183087609824724,
+    "warmup_seconds": 11.479991937987506,
+    "peak_rss_mib": 4635.89453125,
+    "error": null
+  },
+  "reproduction": {
+    "system_id": "qwen",
+    "variant": "baseline",
+    "prompt_id": "development_00",
+    "seed": 17,
+    "continuation": "saw that it was still in the morning. The traveler's hand was still on the 6. The map was on the table, and she had to carry it with her. What is the time when she will have to go back to the library? \n\nA) 6:30  \nB) 7:00  \nC) 6:00  \nD) 7:30  \nAnswer:\n\nTo determine the time when Mina will have to return the library, we need to analyze the information given:\n\n1. The traveler needs the map to get",
+    "stop_reason": "word_limit",
+    "exact_text_match": true,
+    "same_stop": true,
+    "error": null
+  }
+}

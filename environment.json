@@ -1,8 +1,25 @@
 {
-  "hardware": {},
-  "python": "",
-  "packages": {},
-  "training_resources": {},
-  "inference_resources": {},
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 5 125U",
+    "logical_cores": 14,
+    "ram_gib": 14.9,
+    "gpu": null
+  },
+  "python": "3.11.18",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "numpy": "2.1.2",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  },
+  "training_resources": {
+    "device": "CPU only",
+    "threads": 4
+  },
+  "inference_resources": {
+    "device": "CPU only"
+  },
   "cpu_threads": 4
 }
