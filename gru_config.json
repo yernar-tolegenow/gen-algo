@@ -1,5 +1,27 @@
 {
-  "architecture": {},
-  "training": {},
-  "note": "Record your chosen architecture and actual training procedure."
+  "architecture": {
+    "type": "unidirectional GRU language model (word-level, course vocabulary)",
+    "vocab_size": 4096,
+    "embedding_size": 256,
+    "hidden_size": 512,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.002,
+    "lr_decay_per_epoch": 0.8,
+    "epochs": 8,
+    "batch_size": 32,
+    "window": 96,
+    "grad_clip": 1.0,
+    "max_minutes": 30,
+    "log_every_steps": 25,
+    "seed": 1,
+    "checkpoint_selection": "lowest validation NLL at the end of an epoch"
+  },
+  "decoding": {
+    "temperature": 0.8,
+    "top_p": 0.95
+  }
 }

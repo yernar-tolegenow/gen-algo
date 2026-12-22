@@ -1,18 +1,41 @@
 {
-  "seeds": [
-    17,
-    29,
-    43
-  ],
-  "limits": {
-    "max_words": 80,
-    "max_new_tokens": 256,
-    "timeout_seconds": 30
-  },
+  "seeds": [17, 29, 43],
+  "limits": {"max_words": 80, "max_new_tokens": 256, "timeout_seconds": 30},
   "improvement": {
-    "system_id": "CHOOSE_ONE",
-    "description": ""
+    "system_id": "tinystories",
+    "description": "Improved TinyStories-33M: write 3 candidates of at most 85 new tokens each (together at most 256), with no_repeat_ngram_size=3 and repetition_penalty=1.1, score them with simple rules (copying of the opening, repeated word pairs, finished sentence, length), cut an unfinished last sentence, and return the best candidate. Same weights as the baseline."
   },
-  "systems": {},
-  "evaluation_procedure": {}
+  "systems": {
+    "gru": {
+      "model": "own 2-layer unidirectional GRU, 256-dim embeddings, 512 hidden, trained from scratch on the course TinyStories subset",
+      "decoding": {"temperature": 0.8, "top_p": 0.95},
+      "banned_tokens": ["<PAD>", "<BOS>", "<UNK>"]
+    },
+    "tinystories": {
+      "model": "roneneldan/TinyStories-33M (course copy)",
+      "decoding": {"do_sample": true, "temperature": 0.8, "top_p": 0.95},
+      "chat_template": false
+    },
+    "qwen": {
+      "model": "Qwen/Qwen3-0.6B",
+      "decoding": {"do_sample": true, "temperature": 0.8, "top_p": 0.95},
+      "chat_template": false
+    },
+    "chosen": {
+      "model": "HuggingFaceTB/SmolLM2-135M (see model_registry.json)",
+      "decoding": {"do_sample": true, "temperature": 0.8, "top_p": 0.95},
+      "chat_template": false
+    },
+    "tinystories_improved": {
+      "candidates": 3,
+      "tokens_per_candidate": 85,
+      "extra_decoding": {"no_repeat_ngram_size": 3, "repetition_penalty": 1.1},
+      "selection": "highest rule score: -2*copied_trigrams -2*repeated_pairs +0.5*finished_sentence +0.5*length/40"
+    }
+  },
+  "evaluation_procedure": {
+    "human": "own reading of the 15 selected outputs with the common rubric",
+    "automatic": "rule-based evaluator (evaluator_solution.py) on the 30 selected outputs; abstains on coherence and language quality",
+    "baseline": "Prometheus-7B-v2.0 Q4_K_M (course checker)"
+  }
 }

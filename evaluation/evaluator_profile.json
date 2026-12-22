@@ -1,13 +1,10 @@
 {
-  "kind": "CHOOSE_RULE_STATISTICAL_NEURAL_OR_LLM",
-  "name": "",
-  "version": "",
+  "kind": "rule",
+  "name": "Copy-loop-name rule evaluator",
+  "version": "1.0",
   "training_data": [],
-  "calibration": "",
-  "procedure": "",
-  "assessable_criteria": [],
-  "cost": {
-    "currency": null,
-    "amount": 0
-  }
+  "calibration": "No fitting. Thresholds (0.5/0.2 for copying, 0.5/0.25 for repeated word pairs) were chosen by hand and checked on 5 controlled text pairs (evaluation_checks.jsonl) and the course's own examples. The 15 human-rated outputs were not used to set them.",
+  "procedure": "progression: share of continuation word triples found in the opening and share of repeated word pairs inside the continuation -> 0, 1 or 2. factual_consistency: score 1 when the continuation uses a capitalised name that the opening never mentions, otherwise abstain. coherence and language_quality: always abstain.",
+  "assessable_criteria": ["progression", "factual_consistency"],
+  "cost": {"currency": null, "amount": 0}
 }
